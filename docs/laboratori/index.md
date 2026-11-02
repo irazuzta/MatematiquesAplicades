@@ -1,22 +1,30 @@
 # Laboratori
 
-Activitats pas a pas per treballar l'estadística amb eines reals: **RStudio** i
-**Google Sheets**. Totes giren al voltant del mateix conjunt de dades —el registre
-diari de temperatures de l'estació de Nulles/Valls—, de manera que cada activitat
-reutilitza el que ja saps fer i hi afegeix una eina o un càlcul nou.
+Activitats pas a pas per treballar l'estadística amb **dades reals**: el registre diari de temperatures de l'estació de Nulles/Valls. Tot el laboratori es pot fer de dues maneres:
+
+- **Google Sheets** (camí principal): totes les activitats, més la síntesi final.
+- **R** (opcional): les mateixes activitats amb RStudio, per a qui vulgui anar més enllà.
+
+[:material-table: Laboratori amb Google Sheets](sheets/index.md){ .md-button .md-button--primary }
+[:material-language-r: Laboratori amb R (opcional)](r/index.md){ .md-button }
 
 [:material-database: Descarrega el conjunt de dades (nulles_dades_climatiques_diaries.txt)](../assets/dades/nulles_dades_climatiques_diaries.txt){ .md-button }
 
-## Apartats
+## Les activitats
 
-0. [Primer contacte amb les dades](00_primer_contacte.md) — carregar el registre de Nulles/Valls a R i a Sheets, i classificar-ne les variables.
-1. [Una variable dicotòmica](01_variable_dicotomica.md) — construir "nit tropical" (Sí/No) i la seva taula de freqüències.
-2. [Filtrar els mesos d'estiu](02_filtrar_mesos_estiu.md) — quedar-nos només amb juny–setembre abans de calcular.
-3. [Taula amb intervals](03_taula_intervals.md) — agrupar la temperatura mínima en intervals, amb `cut()` i `FREQÜÈNCIA`.
-4. [Agrupar per dècades](04_agrupar_decades.md) — `aggregate()` i taules dinàmiques per veure l'evolució 1950–2025.
-5. [El primer gràfic](05_primer_grafic.md) — un diagrama de barres amb `barplot()` i amb Sheets.
-6. [Gràfics I: sectors, barres i Pareto](06_grafics_sectors_barres_pareto.md) — repartiment de les nits tropicals per mes, i comparació abans i ara.
-7. [Gràfics II: histogrames i línies](07_grafics_histogrames_linies.md) — histogrames, polígons de freqüències i sèries temporals de `TN`.
-8. [Mitjana, mediana i moda](08_centralitat_mitjana_mediana_moda.md) — un estiu «típic» a Nulles i la sensibilitat als valors extrems.
-9. [Rang, variància i desviació típica](09_dispersio_rang_variancia_desviacio.md) — dispersió per dècades i el teorema de Txebixev amb dades reals.
-10. [Percentils, quartils i boxplot](10_percentils_quartils_boxplot.md) — el llindar dels 20 ºC com a percentil i boxplots per dècada.
+| Activitat | Google Sheets | R (opcional) |
+|---|---|---|
+| 0. Primer contacte amb les dades | [Sheets](sheets/00_primer_contacte.md) | [R](r/00_primer_contacte.md) |
+| 1. Una variable dicotòmica | [Sheets](sheets/01_variable_dicotomica.md) | [R](r/01_variable_dicotomica.md) |
+| 2. Filtrar els mesos d'estiu | [Sheets](sheets/02_filtrar_mesos_estiu.md) | [R](r/02_filtrar_mesos_estiu.md) |
+| 3. Taula amb intervals | [Sheets](sheets/03_taula_intervals.md) | [R](r/03_taula_intervals.md) |
+| 4. Agrupar per dècades | [Sheets](sheets/04_agrupar_decades.md) | [R](r/04_agrupar_decades.md) |
+| 5. El primer gràfic | [Sheets](sheets/05_primer_grafic.md) | [R](r/05_primer_grafic.md) |
+| 6. Gràfics I: sectors, barres i Pareto | [Sheets](sheets/06_grafics_sectors_barres_pareto.md) | [R](r/06_grafics_sectors_barres_pareto.md) |
+| 7. Gràfics II: histogrames i línies | [Sheets](sheets/07_grafics_histogrames_linies.md) | [R](r/07_grafics_histogrames_linies.md) |
+| 8. Mitjana, mediana i moda | [Sheets](sheets/08_centralitat_mitjana_mediana_moda.md) | [R](r/08_centralitat_mitjana_mediana_moda.md) |
+| 9. Rang, variància i desviació típica | [Sheets](sheets/09_dispersio_rang_variancia_desviacio.md) | [R](r/09_dispersio_rang_variancia_desviacio.md) |
+| 10. Percentils, quartils i boxplot | [Sheets](sheets/10_percentils_quartils_boxplot.md) | [R](r/10_percentils_quartils_boxplot.md) |
+| 11. Síntesi: ha canviat el clima d'estiu a Nulles? | [Sheets](sheets/11_sintesi_informe.md) | — |
+
+Cada activitat treballa un concepte de la [Teoria](../teoria/index.md); l'activitat de síntesi tanca els cinc blocs amb un petit informe.
