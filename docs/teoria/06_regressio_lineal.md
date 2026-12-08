@@ -49,8 +49,12 @@ Necessitem una mesura de com varien **juntes** les dues variables.
     s_{xy} = \frac{\sum (x_i-\bar{x})(y_i-\bar{y})}{n}
     $$
 
-    - Si $s_{xy}>0$, quan $x$ és més gran que la mitjana, $y$ també ho sol ser: el núvol **puja**.
-    - Si $s_{xy}<0$, quan $x$ és més gran que la mitjana, $y$ sol ser més petita: el núvol **baixa**.
+    El signe de la covariància ens diu en quina direcció va el núvol:
+
+    - Si $s_{xy}>0$: quan $x$ augmenta, $y$ **augmenta** també. El núvol **puja**.
+    - Si $s_{xy}<0$: quan $x$ augmenta, $y$ **disminueix**. El núvol **baixa**.
+
+    Això passa perquè cada producte $(x_i-\bar{x})(y_i-\bar{y})$ és positiu si $x_i$ i $y_i$ estan tots dos per sobre de la seva mitjana (o tots dos per sota), i negatiu si un està per sobre i l'altre per sota.
 
 !!! info "Notació"
 
