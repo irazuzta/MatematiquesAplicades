@@ -70,13 +70,13 @@ Necessitem una mesura de com varien **juntes** les dues variables.
 
 !!! note "Una manera més còmoda de calcular-ho"
 
-    Quan les mitjanes no són números enters, la taula de desviacions és incòmoda. Aleshores es poden fer servir aquestes expressions equivalents, que només necessiten les sumes $\sum x_i y_i$ i $\sum x_i^2$:
+    Hi ha una altra manera de calcular la covariància i les variàncies, sense la taula de desviacions: es fa la mitjana dels productes $x_i y_i$ (o dels quadrats $x_i^2$) i s'hi resta el producte de les mitjanes (o el quadrat de la mitjana):
 
     $$
     s_{xy} = \frac{\sum x_i y_i}{n} - \bar{x}\,\bar{y} \qquad\qquad s_x^2 = \frac{\sum x_i^2}{n} - \bar{x}^2
     $$
 
-    (i, de la mateixa manera, $s_y^2 = \dfrac{\sum y_i^2}{n} - \bar{y}^2$). A l'exemple següent: $s_{xy}=\dfrac{88}{5}-3\cdot5=2{,}6$, el mateix valor que amb la taula.
+    (i, de la mateixa manera, $s_y^2 = \dfrac{\sum y_i^2}{n} - \bar{y}^2$). A l'exemple de sota: $s_{xy}=\dfrac{88}{5}-3\cdot5=2{,}6$, el mateix valor que amb la taula.
 
 Els passos són sempre els mateixos: calcular les dues mitjanes, les desviacions $x_i-\bar{x}$ i $y_i-\bar{y}$, i omplir una taula.
 
