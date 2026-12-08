@@ -152,4 +152,4 @@ poblacions d'un cop d'ull.
 
 Amb la taula de freqüències, els gràfics i les mesures de centralitat i dispersió ja
 treballats, tenim les eines bàsiques de l'estadística descriptiva. El proper pas del
-curs és la **recta de regressió**, que veurem quan tinguem el material preparat.
+curs és el [Bloc 6](06_regressio_lineal.md): la **recta de regressió**, que ens permet estudiar la relació entre dues variables.

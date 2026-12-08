@@ -12,6 +12,7 @@ nav = [
     { "3. Mesures de centralitat" = "teoria/03_mesures_centralitat.md" },
     { "4. Desviació típica" = "teoria/04_desviacio_tipica.md" },
     { "5. Percentils i boxplot" = "teoria/05_percentils_boxplot.md" },
+    { "6. Recta de regressió" = "teoria/06_regressio_lineal.md" },
   ] },
   { "Exercicis i activitats" = "exercicis/index.md" },
   { "Laboratori" = [
@@ -30,6 +31,7 @@ nav = [
       { "9. Rang, variància i desviació típica" = "laboratori/sheets/09_dispersio_rang_variancia_desviacio.md" },
       { "10. Percentils, quartils i boxplot" = "laboratori/sheets/10_percentils_quartils_boxplot.md" },
       { "11. Síntesi: ha canviat el clima?" = "laboratori/sheets/11_sintesi_informe.md" },
+      { "12. Recta de regressió: nits tropicals" = "laboratori/sheets/12_recta_regressio_nits_tropicals.md" },
       { "Annex: script del boxplot" = "laboratori/sheets/annex_boxplot_script.md" },
     ] },
     { "R (opcional)" = [

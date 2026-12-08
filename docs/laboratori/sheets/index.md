@@ -18,6 +18,7 @@ Aquest és el **camí principal** del laboratori. Les activitats giren al voltan
 9. [Rang, variància i desviació típica](09_dispersio_rang_variancia_desviacio.md) — dispersió per dècades i el teorema de Txebixev amb dades reals.
 10. [Percentils, quartils i boxplot](10_percentils_quartils_boxplot.md) — el llindar dels 20 ºC com a percentil i boxplots per dècada.
 11. [Síntesi: ha canviat el clima d'estiu a Nulles?](11_sintesi_informe.md) — l'informe de tancament dels Blocs 1–5.
+12. [Recta de regressió: tendència de les nits tropicals](12_recta_regressio_nits_tropicals.md) — diagrama de dispersió, recta de regressió i coeficient de correlació (Bloc 6).
 
 ## Eines
 

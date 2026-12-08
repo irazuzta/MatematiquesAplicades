@@ -26,5 +26,6 @@ Activitats pas a pas per treballar l'estadística amb **dades reals**: el regist
 | 9. Rang, variància i desviació típica | [Sheets](sheets/09_dispersio_rang_variancia_desviacio.md) | [R](r/09_dispersio_rang_variancia_desviacio.md) |
 | 10. Percentils, quartils i boxplot | [Sheets](sheets/10_percentils_quartils_boxplot.md) | [R](r/10_percentils_quartils_boxplot.md) |
 | 11. Síntesi: ha canviat el clima d'estiu a Nulles? | [Sheets](sheets/11_sintesi_informe.md) | — |
+| 12. Recta de regressió: tendència de les nits tropicals | [Sheets](sheets/12_recta_regressio_nits_tropicals.md) | — |
 
-Cada activitat treballa un concepte de la [Teoria](../teoria/index.md); l'activitat de síntesi tanca els cinc blocs amb un petit informe.
+Cada activitat treballa un concepte de la [Teoria](../teoria/index.md); l'activitat de síntesi tanca els cinc primers blocs amb un petit informe, i l'activitat 12 aplica el Bloc 6 (recta de regressió).

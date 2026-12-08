@@ -153,4 +153,4 @@ Aquestes són limitacions que pots (i has de) esmentar:
 - Hem après a **comunicar** els resultats: una evidència, una taula o un gràfic, i una interpretació amb xifres.
 - Hem identificat les **limitacions** d'una anàlisi: una sola estació, uns mesos concrets i una dècada incompleta.
 
-**Tancament del recorregut (Blocs 1–5):** hem passat de les dades brutes a taules, gràfics, resums de centre, dispersió i posició, sempre sobre el mateix conjunt de dades. El següent bloc del curs és la **relació entre dues variables** (correlació i regressió), on ens preguntarem, per exemple, *quant augmenten les nits tropicals cada any?*
+**Tancament del recorregut (Blocs 1–5):** hem passat de les dades brutes a taules, gràfics, resums de centre, dispersió i posició, sempre sobre el mateix conjunt de dades. El següent bloc del curs és la **relació entre dues variables** (correlació i regressió), on ens preguntarem, per exemple, *quant augmenten les nits tropicals cada any?* Ho veuràs a l'[Activitat 12](12_recta_regressio_nits_tropicals.md).
