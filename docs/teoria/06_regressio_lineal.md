@@ -82,13 +82,15 @@ Els passos són sempre els mateixos: calcular les dues mitjanes, les desviacions
 
 !!! example "**Exemple:** hores d'estudi i nota de 5 alumnes"
 
-    | Alumne | $x_i$ (hores) | $y_i$ (nota) | $x_i-\bar{x}$ | $y_i-\bar{y}$ | $(x_i-\bar{x})(y_i-\bar{y})$ | $(x_i-\bar{x})^2$ | $(y_i-\bar{y})^2$ |
-    |---|---|---|---|---|---|---|---|
-    | A | 1 | 2 | −2 | −3 | 6 | 4 | 9 |
-    | B | 2 | 4 | −1 | −1 | 1 | 1 | 1 |
-    | C | 3 | 5 | 0 | 0 | 0 | 0 | 0 |
-    | D | 4 | 7 | 1 | 2 | 2 | 1 | 4 |
-    | E | 5 | 7 | 2 | 2 | 4 | 4 | 4 |
+    Per abreujar, escrivim $d_x=x_i-\bar{x}$ i $d_y=y_i-\bar{y}$.
+
+    | $x_i$ (hores) | $y_i$ (nota) | $d_x$ | $d_y$ | $d_x\cdot d_y$ | $d_x^2$ | $d_y^2$ |
+    |---|---|---|---|---|---|---|
+    | 1 | 2 | −2 | −3 | 6 | 4 | 9 |
+    | 2 | 4 | −1 | −1 | 1 | 1 | 1 |
+    | 3 | 5 | 0 | 0 | 0 | 0 | 0 |
+    | 4 | 7 | 1 | 2 | 2 | 1 | 4 |
+    | 5 | 7 | 2 | 2 | 4 | 4 | 4 |
     | **Suma** | 15 | 25 | | | **13** | **10** | **18** |
 
     Mitjanes: $\bar{x}=\dfrac{15}{5}=3$ i $\bar{y}=\dfrac{25}{5}=5$.
