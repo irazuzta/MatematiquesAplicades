@@ -1,5 +1,7 @@
 # Bloc 6 — Dues variables: la recta de regressió
 
+[:material-file-pdf-box: Descarrega la presentació (PDF)](../assets/presentacions/Bloc6_Teoria_Recta_Regressio.pdf){ .md-button }
+
 Fins ara hem estudiat **una sola variable** cada vegada: les notes d'una classe, les alçades, les nits tropicals d'un estiu. Però sovint ens interessa saber si **dues variables van lligades**: si els alumnes que estudien més hores treuen millors notes, si quan puja la temperatura augmenta el consum d'aigua, o si el nombre de nits tropicals ha anat creixent amb els anys. La **recta de regressió** i el **coeficient de correlació** serveixen per respondre aquestes preguntes amb números.
 
 ## 1. Dues variables: el núvol de punts
