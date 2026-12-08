@@ -10,7 +10,7 @@ Fins ara hem estudiat **una sola variable** cada vegada: les notes d'una classe,
 
     Si dibuixem cada parella com un punt d'un pla, obtenim el **diagrama de dispersió** (o **núvol de punts**). La variable $x$ és la que fem servir per **predir** i la variable $y$ és la que volem **predir**.
 
-Mirant el núvol de punts ja veiem si hi ha relació: si els punts pugen d'esquerra a dreta, o baixen, o no segueixen cap direcció.
+Amb el núvol de punts podem veure si hi ha relació entre les dues variables. Hi ha tres possibilitats: els punts **pugen** (quan $x$ augmenta, $y$ també), els punts **baixen** (quan $x$ augmenta, $y$ disminueix) o els punts **no segueixen cap direcció**.
 
 ## 2. Què és la recta de regressió i per a què serveix
 
