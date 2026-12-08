@@ -29,9 +29,13 @@ Amb el núvol de punts podem veure si hi ha relació entre les dues variables. H
 
 **Per a què serveix?** Per **predir** el valor de $y$ d'un individu del qual només coneixem $x$: n'hi ha prou amb substituir $x$ a l'equació de la recta.
 
-!!! note "Per què «el més a prop possible»?"
+!!! note "Què vol dir «el més a prop possible»?"
 
-    De rectes que passin pel mig del núvol n'hi ha moltes. La de regressió és la que fa **mínima la suma dels quadrats de les distàncies verticals** entre els punts i la recta. Aquesta idea, anomenada **mètode dels mínims quadrats**, és molt semblant a la de la variança: elevem al quadrat perquè els errors per dalt i per baix no es compensin. Aquí no cal demostrar res: ens quedem amb les fórmules.
+    Per a cada punt, l'**error** és la distància **vertical** entre el punt i la recta (els segments taronges del dibuix). Aquest és el dibuix amb les dades de l'exemple de l'apartat 3:
+
+    ![Errors verticals entre els punts i la recta de regressió](../assets/imatges/fig6_errors.png)
+
+    De rectes que passin pel mig del núvol n'hi ha moltes. La de regressió és la que fa **mínima la suma dels quadrats d'aquests errors**. Elevem els errors al quadrat perquè els de dalt i els de baix no es compensin, com a la variança. Aquí no cal demostrar res: ens quedem amb les fórmules.
 
 ## 3. Com es calcula
 
