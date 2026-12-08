@@ -15,31 +15,36 @@ Fins ara hem descrit les nits tropicals per dècades. Ara volem una cosa més co
 - Comprovar-ho amb les funcions de Sheets i amb la **línia de tendència** del gràfic.
 - Interpretar el pendent i $r$, i fer una predicció (sabent quan no és fiable).
 
+## Les dades
+
+Aquesta activitat **no necessita cap activitat anterior**: treballem amb un fitxer petit que ja té les dades preparades. Conté una fila per cada estiu (juny–setembre) de 1950 a 2025 a l'estació de Nulles/Valls (Servei Meteorològic de Catalunya):
+
+| Columna | Què conté |
+|---|---|
+| `any` | L'any (1950–2025) |
+| `anys_des_de_1950` | Els anys transcorreguts des de 1950 (0, 1, 2, ..., 75). Serà la variable $x$. |
+| `nits_tropicals` | Nombre de nits de l'estiu amb temperatura mínima $TN\ge20$ ºC. Serà la variable $y$. |
+| `dies_calor` | Nombre de dies de l'estiu amb temperatura màxima $TX\ge30$ ºC. |
+
+[:material-database: Descarrega el fitxer (nulles_nits_tropicals_anuals.csv)](../../assets/dades/nulles_nits_tropicals_anuals.csv){ .md-button }
+
+Tots els valors són nombres enters, de manera que la importació no dona problemes de format decimal.
+
 ## Treballem amb Google Sheets
 
-### Pas 0 — Les dades
+### Pas 0 — Importar el fitxer
 
-Fem servir la pestanya `anual` de les Activitats 8 i 9: els anys 1950–2025 a la columna `A` (files 2–77) i, a la `B`, les nits tropicals de cada estiu. Si no la tens, escriu els anys a la columna `A` i, a `B2`:
+1. Crea un full de càlcul nou a Google Sheets.
+2. **Fitxer → Importar → Penja** i tria el fitxer `nulles_nits_tropicals_anuals.csv`.
+3. Tria **Substitueix el full de càlcul** i accepta.
 
-```
-=COMPTA.SI.CONJ(Dades!A:A; A2; Dades!B:B; ">=6"; Dades!B:B; "<=9"; Dades!F:F; ">=20")
-```
-
-i arrossega-la fins a la fila 77.
-
-Afegim una columna nova: els **anys des de 1950**. Amb aquesta variable, l'ordenada de la recta tindrà sentit (és el valor previst per a l'any 1950). A `C1` escriu `t` i, a `C2`:
-
-```
-=A2-1950
-```
-
-(arrossega fins a la fila 77). Ara $x$ és la columna `C` (de 0 a 75) i $y$ és la columna `B`.
+Han de quedar **76 files de dades** (files 2–77) i 4 columnes: `A` (any), `B` (anys des de 1950), `C` (nits tropicals) i `D` (dies de calor). No cal fer res més amb les dades.
 
 ### Pas 1 — El diagrama de dispersió
 
-1. Selecciona les columnes `C` i `B` (si no són veïnes, selecciona `C1:C77` i, amb **Ctrl**, `B1:B77`).
+1. Selecciona les columnes `B` i `C` (de la fila 1 a la 77).
 2. **Inserir → Gràfic**. A l'editor de gràfics, tria el tipus **Gràfic de dispersió**.
-3. Comprova que l'eix horitzontal és `t` i el vertical, les nits tropicals. Posa-hi títol i noms d'eixos.
+3. Comprova que l'eix horitzontal és `anys_des_de_1950` i el vertical, `nits_tropicals`. Posa-hi títol i noms d'eixos.
 
 ![Diagrama de dispersió de les nits tropicals (aspecte orientatiu)](../../assets/laboratori/imatges/fig12_dispersio.png)
 
@@ -49,25 +54,25 @@ Afegim una columna nova: els **anys des de 1950**. Amb aquesta variable, l'orden
 
 ### Pas 2 — Calculem la recta amb les fórmules del Bloc 6
 
-A la columna `D`, escriu `producte` a `D1` i calcula, a cada fila, el producte de les desviacions $(x_i-\bar{x})(y_i-\bar{y})$. Per fer-ho, primer cal tenir les mitjanes en dues cel·les. A la columna `H` escriu aquests càlculs (les etiquetes a la `G`):
+A la columna `E`, escriu `producte` a `E1` i calcula, a cada fila, el producte de les desviacions $(x_i-\bar{x})(y_i-\bar{y})$. Per fer-ho, primer cal tenir les mitjanes en dues cel·les. A la columna `H` escriu aquests càlculs (les etiquetes a la `G`):
 
 ```
-G2:  mitjana x      H2:  =MITJANA(C2:C77)
-G3:  mitjana y      H3:  =MITJANA(B2:B77)
-G4:  desv. típica x H4:  =DESVEST.P(C2:C77)
-G5:  desv. típica y H5:  =DESVEST.P(B2:B77)
+G2:  mitjana x      H2:  =MITJANA(B2:B77)
+G3:  mitjana y      H3:  =MITJANA(C2:C77)
+G4:  desv. típica x H4:  =DESVEST.P(B2:B77)
+G5:  desv. típica y H5:  =DESVEST.P(C2:C77)
 ```
 
-Ara, a `D2`:
+Ara, a `E2`:
 
 ```
-=(C2-$H$2)*(B2-$H$3)
+=(B2-$H$2)*(C2-$H$3)
 ```
 
 i arrossega fins a la fila 77. La covariància és la mitjana d'aquesta columna. Continua a la columna `H`:
 
 ```
-G6:  covariància s_xy   H6:  =MITJANA(D2:D77)
+G6:  covariància s_xy   H6:  =MITJANA(E2:E77)
 G7:  pendent b          H7:  =H6/H4^2
 G8:  ordenada a         H8:  =H3-H7*H2
 G9:  correlació r       H9:  =H6/(H4*H5)
@@ -97,9 +102,9 @@ La recta és $\ y = 1{,}49 + 0{,}32\,x$.
 Sheets ja té funcions que fan aquests càlculs directament. Escriu-les en cel·les lliures i comprova que donen els mateixos valors:
 
 ```
-=PENDENT(B2:B77; C2:C77)
-=INTERSECCIÓ.EIX(B2:B77; C2:C77)
-=COEF.CORREL(B2:B77; C2:C77)
+=PENDENT(C2:C77; B2:B77)
+=INTERSECCIÓ.EIX(C2:C77; B2:B77)
+=COEF.CORREL(C2:C77; B2:B77)
 ```
 
 Atenció a l'**ordre dels arguments**: primer els valors de $y$ i després els de $x$. Si el teu Sheets està en anglès, les funcions són `SLOPE`, `INTERCEPT` i `CORREL`. Si no trobes algun nom en català, escriu `=PEND` o `=COEF` a una cel·la i fes servir els suggeriments que et mostra Sheets.
@@ -114,7 +119,7 @@ El gràfic dibuixa la recta i en mostra l'equació i el valor de $R^2$. Han de c
 
 ### Pas 5 — Predicció i residu
 
-Amb l'equació podem predir. Per a l'any 2000 ($t=50$):
+Amb l'equació podem predir. Per a l'any 2000 ($x=50$ anys des de 1950):
 
 ```
 =H8 + H7*50
@@ -122,9 +127,9 @@ Amb l'equació podem predir. Per a l'any 2000 ($t=50$):
 
 Surten unes **17,5 nits tropicals** previstes. El valor real va ser **13**, és a dir, la recta s'equivoca en unes 4,5 nits: és normal amb $r\approx0{,}64$.
 
-Per al 2003 ($t=53$) la recta prediu unes 18,5 nits i en va haver-hi **42**: un any molt per sobre de la tendència.
+Per al 2003 ($x=53$) la recta prediu unes 18,5 nits i en va haver-hi **42**: un any molt per sobre de la tendència.
 
-Si provem amb $t=80$ (l'any 2030) surten unes 27 nits, però és una **extrapolació**: l'hem de prendre només com una indicació.
+Si provem amb $x=80$ (l'any 2030) surten unes 27 nits, però és una **extrapolació**: l'hem de prendre només com una indicació.
 
 ## Interpretació
 
@@ -137,17 +142,11 @@ Respon amb frases curtes i amb números:
 
 ## Per practicar
 
-a) Fes el mateix amb la **temperatura mínima mitjana de cada estiu** (en comptes de les nits tropicals). Afegeix una columna amb:
+a) Fes una altra recta amb les mateixes columnes: les **nits tropicals** ($y$) en funció dels **dies de calor** ($x$, columna `D`). Has d'obtenir $b\approx0{,}44$, $a\approx-5{,}4$ i $r\approx0{,}77$. Què vol dir el pendent? És una relació més forta o més feble que la dels anys? Té sentit físic que sigui així?
 
-```
-=MITJANA.SI.CONJ(Dades!F:F; Dades!A:A; A2; Dades!B:B; ">=6"; Dades!B:B; "<=9")
-```
+b) Calcula la recta només amb els **cinc últims estius** (2021–2025, files 73–77) amb els anys des de 1950 com a $x$. Han de sortir $b=2{,}8$ i $r\approx0{,}50$, com a l'exercici 6.6. Per què és tan diferent del pendent de tota la sèrie (0,32)?
 
-Has d'obtenir $b\approx0{,}026$ ºC per any (uns **0,26 ºC cada 10 anys**), $a\approx15{,}6$ ºC i $r\approx0{,}60$.
-
-b) Calcula la recta només amb els **cinc últims estius** (2021–2025, amb $x=0,1,2,3,4$). Han de sortir $b=2{,}8$ i $r\approx0{,}50$, com a l'exercici 6.6. Per què és tan diferent del pendent de tota la sèrie (0,32)?
-
-c) Fes la recta només amb **1950–1985** ($t=0$ a $35$) i després només amb **1986–2025**. Compara els pendents (surten aproximadament $-0{,}24$ i $0{,}62$ nits per any). Què et diu de la tendència?
+c) Fes la recta només amb **1950–1985** (files 2–37) i després només amb **1986–2025** (files 38–77). Compara els pendents (surten aproximadament $-0{,}24$ i $0{,}62$ nits per any). Què et diu de la tendència?
 
 ## Resum de l'activitat
 
